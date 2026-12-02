@@ -27,13 +27,13 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-7">
+        <nav className="hidden md:flex items-center gap-6 lg:gap-8">
           {navLinks.map(({ href, label }) => (
             <Link
               key={href}
               href={href}
-              className={`text-[16px] transition-colors ${
-                pathname === href ? "text-forest-deep font-bold" : "text-ink-body hover:text-forest-deep"
+              className={`text-[16px] lg:text-[18px] transition-colors ${
+                pathname === href ? "text-forest-deep font-bold" : "text-ink font-medium hover:text-forest-deep"
               }`}
             >
               {label}
@@ -41,7 +41,7 @@ export default function Navbar() {
           ))}
           <a
             href={CONTACT.tel}
-            className="h-11 px-5 inline-flex items-center rounded-[var(--radius-md)] border-2 border-forest text-forest-deep font-bold text-[15px] hover:bg-mint transition-colors"
+            className="h-11 lg:h-12 px-5 inline-flex items-center rounded-[var(--radius-md)] border-2 border-forest text-forest-deep font-bold text-[15px] lg:text-[17px] hover:bg-mint transition-colors"
           >
             상담 {CONTACT.phone}
           </a>
