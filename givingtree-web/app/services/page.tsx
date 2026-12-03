@@ -4,7 +4,7 @@ import { Cta, PageHero, Section } from "@/components/sandal";
 
 export const metadata: Metadata = {
   title: "서비스 | 샌달조식",
-  description: "기업 정기조식, 단체 도시락, 김밥·한식 라인, 행사 간식 패키지, 대규모 케이터링 — 샌달조식의 5가지 B2B 식사 서비스.",
+  description: "기업 정기조식, 단체 도시락, 행사 간식 패키지, 대규모 케이터링 — 샌달조식의 4가지 B2B 식사 서비스.",
 };
 
 const services = [
@@ -28,14 +28,6 @@ const services = [
   },
   {
     num: "03",
-    title: "김밥 · 유부초밥 한식 라인",
-    subtitle: "Korean Food Line",
-    desc: "김밥 13종·유부초밥 7종·컵밥 6종. 한식이 익숙한 분들의 선택지를 넓힙니다.",
-    detail: "매일 새벽 직접 생산하는 한식 라인입니다. 재료부터 약속까지, 보이지 않는 곳에서도 같은 기준을 지킵니다. 매일 다른 메뉴를 같은 품질로 제조합니다.",
-    tags: ["김밥 13종", "유부초밥 7종", "컵밥 6종"],
-  },
-  {
-    num: "04",
     title: "행사 간식 패키지",
     subtitle: "Event Snack Package",
     desc: "학회·세미나·임직원 행사의 담당자 부담을 줄여드립니다.",
@@ -43,7 +35,7 @@ const services = [
     tags: ["맞춤 제안", "견적 협의", "행사 전담"],
   },
   {
-    num: "05",
+    num: "04",
     title: "대규모 케이터링",
     subtitle: "Large-scale Catering",
     desc: "대형 행사. 정확한 준비와 현장 대응이 핵심입니다.",
