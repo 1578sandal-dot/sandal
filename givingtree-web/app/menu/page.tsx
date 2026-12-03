@@ -23,7 +23,7 @@ export default function MenuPage() {
       />
 
       <section className="bg-forest">
-        <dl className="max-w-5xl mx-auto px-4 md:px-10 py-8 grid grid-cols-3 text-center">
+        <dl className="max-w-7xl mx-auto px-4 md:px-10 py-8 grid grid-cols-3 text-center">
           {facts.map(({ value, label }) => (
             <div key={label}>
               <dt className="sr-only">{label}</dt>

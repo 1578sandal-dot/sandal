@@ -29,7 +29,7 @@ export default function HomePage() {
       <BlogPopup />
       {/* 히어로 */}
       <section className="bg-surface">
-        <div className="max-w-5xl mx-auto px-4 md:px-10 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+        <div className="max-w-7xl mx-auto px-4 md:px-10 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
           <div className="break-keep">
             <span className="inline-block bg-mint text-forest-deep text-[14px] font-bold rounded-full px-4 py-1.5">기업 조식 정기운영 전문</span>
             <h1 className="mt-5 text-ink text-[40px] leading-[50px] md:text-[56px] md:leading-[68px] font-extrabold tracking-[-0.02em]">
@@ -54,7 +54,7 @@ export default function HomePage() {
 
       {/* 숫자 띠 */}
       <section className="bg-forest">
-        <dl className="max-w-5xl mx-auto px-4 md:px-10 py-10 grid grid-cols-2 md:grid-cols-4 gap-y-8">
+        <dl className="max-w-7xl mx-auto px-4 md:px-10 py-10 grid grid-cols-2 md:grid-cols-4 gap-y-8">
           {stats.map((s) => (
             <div key={s.label} className="text-center">
               <dt className="sr-only">{s.label}</dt>
@@ -110,7 +110,7 @@ export default function HomePage() {
 
       {/* 상담 띠 */}
       <section className="bg-forest text-white">
-        <div className="max-w-5xl mx-auto px-4 md:px-10 py-14 md:py-16 flex flex-col md:flex-row md:items-center md:justify-between gap-8 break-keep">
+        <div className="max-w-7xl mx-auto px-4 md:px-10 py-14 md:py-16 flex flex-col md:flex-row md:items-center md:justify-between gap-8 break-keep">
           <div>
             <h2 className="text-[28px] leading-9 md:text-[34px] md:leading-[44px] font-extrabold tracking-[-0.02em]">
               귀사의 아침,<br />

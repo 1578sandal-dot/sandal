@@ -209,7 +209,7 @@ export const MENU_CATEGORY_COUNT = categories.length;
 
 export default function MenuClient() {
   return (
-    <div className="max-w-5xl mx-auto px-4 md:px-10">
+    <div className="max-w-7xl mx-auto px-4 md:px-10">
       {/* 카테고리 바로가기 */}
       <nav aria-label="메뉴 카테고리" className="grid grid-cols-2 sm:grid-cols-4 gap-3">
         {categories.map(({ id, name, items }) => (

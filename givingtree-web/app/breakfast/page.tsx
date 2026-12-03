@@ -86,7 +86,7 @@ export default function BreakfastPage() {
     <>
       {/* 01 표지 */}
       <section className="bg-surface pt-12 pb-16 md:pt-20 md:pb-20">
-        <div className="max-w-5xl mx-auto px-4 md:px-10">
+        <div className="max-w-7xl mx-auto px-4 md:px-10">
           <div className="grid md:grid-cols-[1fr_1.1fr] gap-10 md:gap-12 items-center">
             <div className="break-keep">
               <p className="text-gold-text text-[15px] font-bold tracking-[0.14em] mb-5">대기업 및 공공기관 조식 운영 전문</p>

@@ -12,7 +12,7 @@ const links = [
 export default function Footer() {
   return (
     <footer className="bg-ink text-white/75">
-      <div className="max-w-5xl mx-auto px-4 md:px-10 py-14">
+      <div className="max-w-7xl mx-auto px-4 md:px-10 py-14">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Brand */}
           <div>

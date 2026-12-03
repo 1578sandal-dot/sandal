@@ -67,7 +67,7 @@ export default function ServicesPage() {
       />
 
       <section className="bg-forest">
-        <div className="max-w-5xl mx-auto px-4 md:px-10 py-10 grid md:grid-cols-3 gap-6 md:gap-0 md:divide-x divide-white/20 break-keep">
+        <div className="max-w-7xl mx-auto px-4 md:px-10 py-10 grid md:grid-cols-3 gap-6 md:gap-0 md:divide-x divide-white/20 break-keep">
           {principles.map(({ title, desc }) => (
             <div key={title} className="md:px-8 md:first:pl-0 md:last:pr-0">
               <h2 className="text-logo-yellow text-[20px] font-bold">{title}</h2>

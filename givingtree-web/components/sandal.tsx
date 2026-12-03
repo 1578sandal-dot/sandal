@@ -26,7 +26,7 @@ export function Section({
 }) {
   return (
     <section id={id} className={`${tones[tone]} py-16 md:py-20`}>
-      <div className="max-w-5xl mx-auto px-4 md:px-10">{children}</div>
+      <div className="max-w-7xl mx-auto px-4 md:px-10">{children}</div>
     </section>
   );
 }
@@ -63,7 +63,7 @@ export function SectionHeading({
 export function PageHero({ eyebrow, title, description }: { eyebrow: string; title: ReactNode; description?: ReactNode }) {
   return (
     <section className="bg-cream">
-      <div className="max-w-5xl mx-auto px-4 md:px-10 py-14 md:py-20 break-keep">
+      <div className="max-w-7xl mx-auto px-4 md:px-10 py-14 md:py-20 break-keep">
         <p className="text-gold-text text-[15px] leading-5 font-bold tracking-[0.14em] uppercase mb-4">{eyebrow}</p>
         <h1 className="text-ink text-[34px] leading-[44px] md:text-[48px] md:leading-[60px] font-extrabold tracking-[-0.02em] [&_em]:not-italic [&_em]:text-forest-deep">
           {title}

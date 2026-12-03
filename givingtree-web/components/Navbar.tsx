@@ -19,7 +19,7 @@ export default function Navbar() {
 
   return (
     <header className="bg-surface border-b border-line">
-      <div className="max-w-5xl mx-auto px-4 md:px-10 h-28 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 md:px-10 h-28 flex items-center justify-between">
         {/* 로고: BI 최소 가로 96px */}
         <Link href="/" className="shrink-0" aria-label="샌달조식 홈">
           {/* eslint-disable-next-line @next/next/no-img-element */}
