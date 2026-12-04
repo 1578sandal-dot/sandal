@@ -1,0 +1,14 @@
+# 옛 사이트(.htm) 주소 → 홈 301 (2026-12)
+# 쿼리(?no=1 등)가 붙어도 같은 규칙으로 홈으로 이동합니다.
+# 목록에 없는 주소는 한글 404 페이지(app/not-found.tsx)로 받습니다. 전체를 홈으로 보내는 규칙은 넣지 않습니다.
+/what_gt01.htm        /    301
+/what_gt02.htm        /    301
+/what_gt03.htm        /    301
+/what_gt04.htm        /    301
+/what_gt05.htm        /    301
+/why_gt01.htm         /    301
+/why_gt02.htm         /    301
+/download.htm         /    301
+/contact01.htm        /    301
+/contact02.htm        /    301
+/member/privacy.html  /    301
