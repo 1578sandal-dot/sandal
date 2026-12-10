@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Cta, PageHero, Section, SectionHeading } from "@/components/sandal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: "회사소개 | 샌달조식",
   description: "2013년부터 10년간 현장에서 버텨온 ㈜더기빙트리의 이야기. 착즙주스에서 시작해 기업 조식 운영 브랜드 샌달조식으로.",
 };

@@ -3,6 +3,7 @@ import MenuClient, { MENU_CATEGORY_COUNT } from "@/components/MenuClient";
 import { Button, PageHero } from "@/components/sandal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/menu" },
   title: "메뉴 | 샌달조식",
   description: "샌달조식의 샌드위치, 베이글, 김밥, 유부초밥, 컵밥, 샐러드, 사이드 메뉴를 소개합니다. 다양한 메뉴를 4주 식단으로 운영합니다.",
 };

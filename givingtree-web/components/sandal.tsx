@@ -2,6 +2,20 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 
+// 대표 주소 (canonical·사이트맵 기준)
+export const SITE_URL = "https://thegivingtree.co.kr";
+
+// 사이트맵에 올리는 실제 페이지
+export const SITE_PAGES = [
+  { path: "/", priority: 1.0 },
+  { path: "/breakfast", priority: 0.9 },
+  { path: "/menu", priority: 0.8 },
+  { path: "/services", priority: 0.8 },
+  { path: "/about", priority: 0.6 },
+  { path: "/contact", priority: 0.6 },
+  { path: "/privacy", priority: 0.3 },
+];
+
 export const CONTACT = {
   phone: "1522-4633",
   tel: "tel:15224633",

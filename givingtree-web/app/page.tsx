@@ -1,6 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Button, CONTACT, Section } from "@/components/sandal";
 import BlogPopup from "@/components/BlogPopup";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const stats = [
   { value: "10년+", label: "운영 노하우" },

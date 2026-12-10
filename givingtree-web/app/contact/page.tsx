@@ -3,6 +3,7 @@ import ContactForm from "@/components/ContactForm";
 import { CONTACT, PageHero, Section } from "@/components/sandal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "문의하기 | 샌달조식",
   description: "기업 조식 견적 및 상담 문의. 인원·지역·예산·운영조건을 알려주시면 운영 가능 여부부터 안내드립니다. 상담 전화 1522-4633.",
 };

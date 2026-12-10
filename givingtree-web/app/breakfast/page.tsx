@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Button, Chip, Closing, CONTACT, Cta, Section, SectionHeading, StatGroup } from "@/components/sandal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/breakfast" },
   title: "기업 정기조식 | 샌달조식",
   description: "4주 식단, 주요 메뉴 직접 제조, 새벽배송, 사내진열까지. 샌달조식 기업 정기조식 운영 방식과 예산별 구성, 운영조건을 확인하세요.",
 };

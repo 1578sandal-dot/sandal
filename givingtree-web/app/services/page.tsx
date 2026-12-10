@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Cta, PageHero, Section } from "@/components/sandal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/services" },
   title: "서비스 | 샌달조식",
   description: "기업 정기조식, 단체 도시락, 행사 간식 패키지, 대규모 케이터링 — 샌달조식의 4가지 B2B 식사 서비스.",
 };
