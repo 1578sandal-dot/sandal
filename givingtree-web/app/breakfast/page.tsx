@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { Button, Chip, Closing, CONTACT, Cta, Section, SectionHeading, StatGroup } from "@/components/sandal";
 
 export const metadata: Metadata = {
@@ -11,10 +12,10 @@ export const metadata: Metadata = {
 const img = (name: string) => `/images/sandal/${name}.jpg`;
 
 const direct = [
-  { label: "DIRECT 01", title: "주요 원재료 직접 확인 및 구매 관리", desc: "신선한 식재료의 선별부터 검수와 구매까지, 샌달조식이 원천부터 직접 관리합니다.", src: "direct-1" },
-  { label: "DIRECT 02", title: "주요 메뉴 직접 제조 및 포장", desc: "자체 위생 생산 시설에서 메인 메뉴를 직접 조리하고, 품질 유지를 위해 꼼꼼하게 포장합니다.", src: "direct-2", highlight: true },
-  { label: "DIRECT 03", title: "새벽배송으로 아침을 전달", desc: "준비한 조식을 약속된 시간에 전달해, 임직원이 아침에 바로 이용할 수 있도록 합니다.", src: "direct-3" },
-  { label: "DIRECT 04", title: "사내 지정 장소 진열", desc: "사전에 약속된 위치에 조식을 진열하여 별도의 세팅없이 직원들이 바로 이용할 수 있도록 합니다.", src: "direct-4" },
+  { label: "DIRECT 01", title: "주요 원재료 직접 확인 및 구매 관리", desc: "신선한 식재료의 선별부터 검수와 구매까지, 샌달조식이 원천부터 직접 관리합니다.", src: "direct-1", href: "/kitchen" },
+  { label: "DIRECT 02", title: "주요 메뉴 직접 제조 및 포장", desc: "자체 위생 생산 시설에서 메인 메뉴를 직접 조리하고, 품질 유지를 위해 꼼꼼하게 포장합니다.", src: "direct-2", href: "/kitchen", highlight: true },
+  { label: "DIRECT 03", title: "새벽배송으로 아침을 전달", desc: "준비한 조식을 약속된 시간에 전달해, 임직원이 아침에 바로 이용할 수 있도록 합니다.", src: "direct-3", href: "/delivery" },
+  { label: "DIRECT 04", title: "사내 지정 장소 진열", desc: "사전에 약속된 위치에 조식을 진열하여 별도의 세팅없이 직원들이 바로 이용할 수 있도록 합니다.", src: "direct-4", href: "/display" },
 ];
 
 const caseFacts = [
@@ -128,6 +129,9 @@ export default function BreakfastPage() {
                 <p className={`text-[14px] font-bold tracking-[0.1em] ${d.highlight ? "text-logo-yellow" : "text-gold-text"}`}>{d.label}</p>
                 <h3 className={`mt-2 text-[20px] leading-7 font-bold ${d.highlight ? "text-white" : "text-forest-deep"}`}>{d.title}</h3>
                 <p className={`mt-2 text-[16px] leading-[26px] ${d.highlight ? "text-white/85" : "text-ink-body"}`}>{d.desc}</p>
+                <Link href={d.href} className={`inline-block mt-4 text-[15px] font-bold hover:underline underline-offset-4 ${d.highlight ? "text-white" : "text-forest-deep"}`}>
+                  자세히 보기 ›
+                </Link>
               </div>
             </article>
           ))}
