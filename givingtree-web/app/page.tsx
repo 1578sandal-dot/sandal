@@ -15,11 +15,11 @@ const stats = [
 ];
 
 const keywords = [
-  { title: "4주 식단", desc: "운영요일·예산·선호도에 맞춰 제안", href: "/breakfast#plan" },
-  { title: "직접 제조", desc: "주요 메뉴를 자체 위생 시설에서", href: "/breakfast#direct-2" },
-  { title: "새벽배송", desc: "새벽 3~6시, 약정 시간 협의", href: "/breakfast#direct-3" },
-  { title: "사내진열", desc: "지정 장소에 별도 세팅 없이", href: "/breakfast#direct-4" },
-  { title: "무료 시식", desc: "도입 검토 기업 대상 안내", href: "/contact#inquiry" },
+  { title: "4주 식단", desc: "운영요일·예산·선호도에 맞춰 제안", href: "/plan" },
+  { title: "직접 제조", desc: "주요 메뉴를 자체 위생 시설에서", href: "/kitchen" },
+  { title: "새벽배송", desc: "새벽 3~6시, 약정 시간 협의", href: "/delivery" },
+  { title: "사내진열", desc: "지정 장소에 별도 세팅 없이", href: "/display" },
+  { title: "무료 시식", desc: "도입 검토 기업 대상 안내", href: "/trial" },
 ];
 
 const worries = [

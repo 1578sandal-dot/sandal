@@ -9,6 +9,11 @@ export const SITE_URL = "https://thegivingtree.co.kr";
 export const SITE_PAGES = [
   { path: "/", priority: 1.0 },
   { path: "/breakfast", priority: 0.9 },
+  { path: "/plan", priority: 0.7 },
+  { path: "/kitchen", priority: 0.7 },
+  { path: "/delivery", priority: 0.7 },
+  { path: "/display", priority: 0.7 },
+  { path: "/trial", priority: 0.7 },
   { path: "/menu", priority: 0.8 },
   { path: "/services", priority: 0.8 },
   { path: "/about", priority: 0.6 },
