@@ -6,7 +6,7 @@ import { Section, StatGroup } from "@/components/sandal";
 export const metadata: Metadata = {
   alternates: { canonical: "/kitchen" },
   title: "직접 제조 | 샌달조식",
-  description: "주요 원재료 확인부터 자체 위생 생산 시설의 제조·포장까지 샌달조식이 직접 관리합니다. 생산물배상책임보험에 가입되어 있습니다.",
+  description: "주요 원재료 확인부터 자체 위생 생산 시설의 제조·포장까지 샌달조식이 직접 관리합니다. 음식물배상책임보험 1억 원에 가입되어 있습니다.",
 };
 
 export default function KitchenPage() {
@@ -64,12 +64,12 @@ export default function KitchenPage() {
         <div className="grid md:grid-cols-[1fr_auto] gap-8 items-center break-keep">
           <div>
             <p className="text-gold-text text-[15px] font-bold tracking-[0.14em]">OFFICIAL PROOF</p>
-            <h2 className="mt-3 text-ink text-[26px] md:text-[30px] font-extrabold tracking-[-0.02em]">확인 가능한 자료</h2>
+            <h2 className="mt-3 text-ink text-[26px] md:text-[30px] font-extrabold tracking-[-0.02em]">음식물배상책임보험 1억 가입</h2>
             <p className="mt-4 text-ink-body text-[16px] md:text-[17px] leading-7">
-              생산물배상책임보험에 가입되어 있고, 부피 조절 용기 실용신안 특허를 보유하고 있습니다. 공급업체 검토 시 자료를 확인하실 수 있습니다.
+              DB손해보험 음식물배상책임보험에 가입되어 있으며, 1사고당 최대 1억 원까지 보상합니다. 부피 조절 용기 실용신안 특허도 보유하고 있습니다.
             </p>
           </div>
-          <Image src="/images/sandal/cert-insurance.jpg" alt="생산물배상책임보험 가입증명서" width={304} height={437} className="w-[200px] h-auto border border-line rounded-[var(--radius-sm)] mx-auto" />
+          <Image src="/images/sandal/cert-insurance.jpg" alt="음식물배상책임보험 가입증명서" width={304} height={437} className="w-[200px] h-auto border border-line rounded-[var(--radius-sm)] mx-auto" />
         </div>
       </Section>
       <KeywordFooter current="kitchen" />
