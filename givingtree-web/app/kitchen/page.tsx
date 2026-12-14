@@ -55,7 +55,7 @@ export default function KitchenPage() {
                   <p>샌달조식이 단일 창구로 바로 대응합니다.</p>
                 </>
               ),
-              photo: { src: "/images/sandal/kitchen-bake.jpg", alt: "자체 시설에서 마들렌을 굽는 모습", w: 1000, h: 663 },
+              photo: { src: "/images/sandal/one-stop.jpg", alt: "주문부터 배송까지 한 화면에서 관리하는 모습", w: 1400, h: 788 },
             },
           ]}
         />
