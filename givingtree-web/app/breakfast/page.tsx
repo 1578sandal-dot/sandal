@@ -242,7 +242,7 @@ export default function BreakfastPage() {
         />
         <div className="grid grid-cols-2 gap-4 md:gap-6 max-w-3xl mx-auto">
           {[
-            { src: "cert-insurance", title: "생산물배상책임보험", desc: "기업 조식 운영 시 확인 가능한 보험가입 자료" },
+            { src: "cert-insurance", title: "음식물배상책임보험", desc: "기업 조식 운영 시 확인 가능한 보험가입 자료" },
             { src: "cert-trademark", title: "지식재산권 등록", desc: "보유 지식재산권의 실제 등록자료" },
           ].map((c) => (
             <article key={c.src} className="bg-surface-subtle border border-line rounded-[var(--radius-xl)] p-5 md:p-8 text-center break-keep">
