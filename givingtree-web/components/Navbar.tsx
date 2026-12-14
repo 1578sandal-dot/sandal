@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { CONTACT } from "@/components/sandal";
 import { MENU_NAV } from "@/components/MenuClient";
 
@@ -64,6 +64,14 @@ const PANEL_HEIGHT = Math.max(...navLinks.map((l) => l.subs.length)) * SUB_ROW +
 export default function Navbar() {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
+  // 세부메뉴가 펼쳐진 채 스크롤하면 접어서 대메뉴만 남김. 메뉴에 마우스를 다시 올리면 펼침
+  const [subsClosed, setSubsClosed] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setSubsClosed(true);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   return (
     <header className="sticky top-0 z-40 bg-surface border-b border-line">
@@ -76,9 +84,12 @@ export default function Navbar() {
 
         {/* Desktop Nav: 마우스를 올리면 모든 세부메뉴가 각 메뉴 아래에 펼쳐짐 */}
         <nav className="hidden md:flex flex-1 items-center self-stretch">
-          <div className="group/menu flex-1 flex justify-evenly self-stretch ml-8 mr-6 lg:ml-16 lg:mr-8">
+          <div
+            data-closed={subsClosed || undefined}
+            className="group/menu flex-1 flex justify-evenly self-stretch ml-8 mr-6 lg:ml-16 lg:mr-8"
+          >
             {navLinks.map(({ href, label, subs }) => (
-              <div key={href} className="relative flex items-center">
+              <div key={href} className="relative flex items-center" onMouseEnter={() => setSubsClosed(false)} onFocus={() => setSubsClosed(false)}>
                 <Link
                   href={href}
                   className={`text-[16px] lg:text-[18px] font-semibold transition-colors ${
@@ -87,7 +98,7 @@ export default function Navbar() {
                 >
                   {label}
                 </Link>
-                <ul className="absolute z-10 top-full left-1/2 -translate-x-1/2 pt-5 w-max text-center hidden group-hover/menu:block group-has-[:focus-visible]/menu:block">
+                <ul className="absolute z-10 top-full left-1/2 -translate-x-1/2 pt-5 w-max text-center hidden group-hover/menu:block group-has-[:focus-visible]/menu:block group-data-[closed]/menu:!hidden">
                   {subs.map((s) => (
                     <li key={s.href}>
                       <Link
@@ -105,7 +116,7 @@ export default function Navbar() {
             {/* 펼침 배경 */}
             <div
               aria-hidden
-              className="absolute left-0 right-0 top-full bg-surface border-b border-line shadow-[var(--shadow-card)] hidden group-hover/menu:block group-has-[:focus-visible]/menu:block"
+              className="absolute left-0 right-0 top-full bg-surface border-b border-line shadow-[var(--shadow-card)] hidden group-hover/menu:block group-has-[:focus-visible]/menu:block group-data-[closed]/menu:!hidden"
               style={{ height: PANEL_HEIGHT }}
             />
           </div>
