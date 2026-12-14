@@ -14,6 +14,14 @@ const stats = [
   { value: "98.7%", label: "기존 고객평가" },
 ];
 
+const keywords = [
+  { title: "4주 식단", desc: "운영요일·예산·선호도에 맞춰 제안", href: "/breakfast#plan" },
+  { title: "직접 제조", desc: "주요 메뉴를 자체 위생 시설에서", href: "/breakfast#direct-2" },
+  { title: "새벽배송", desc: "새벽 3~6시, 약정 시간 협의", href: "/breakfast#direct-3" },
+  { title: "사내진열", desc: "지정 장소에 별도 세팅 없이", href: "/breakfast#direct-4" },
+  { title: "무료 시식", desc: "도입 검토 기업 대상 안내", href: "/contact#inquiry" },
+];
+
 const worries = [
   { q: "오늘은 또 뭘 시키지?", a: "기업별 운영요일·예산·선호도를 고려해 4주 식단안을 제안하고 협의합니다." },
   { q: "수량이 모자라면 어떡하지?", a: "약정한 수량을 새벽에 전달하고, 수량 변경은 원칙적으로 최소 2일 전 협의합니다." },
@@ -49,24 +57,39 @@ export default function HomePage() {
               <Button href="/menu" variant="secondary" size="md">메뉴 보기</Button>
             </div>
           </div>
-          <div className="flex justify-center">
+          <div className="flex flex-col items-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/sandal-logo-green.svg" alt="샌달조식 로고" width={400} height={347} className="w-full max-w-[240px] md:max-w-[400px] h-auto" />
+            <img src="/brand/sandal-logo-green.svg" alt="샌달조식 로고" width={400} height={347} className="w-full max-w-[240px] md:max-w-[340px] h-auto" />
+            {/* 숫자 근거: 로고 아래 작게 */}
+            <dl className="mt-8 w-full max-w-[480px] grid grid-cols-2 gap-y-5 md:grid-cols-4 md:gap-y-0 md:divide-x divide-line">
+              {stats.map((s) => (
+                <div key={s.label} className="text-center px-1 break-keep">
+                  <dt className="sr-only">{s.label}</dt>
+                  <dd className="text-forest-deep text-[18px] leading-6 md:text-[22px] md:leading-7 font-extrabold tracking-[-0.02em]">{s.value}</dd>
+                  <dd className="mt-1 text-ink-muted text-[12px] leading-4 md:text-[13px]">{s.label}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
       </section>
 
-      {/* 숫자 띠 */}
+      {/* 핵심 키워드 바로가기 */}
       <section className="bg-forest">
-        <dl className="max-w-7xl mx-auto px-4 md:px-10 py-10 grid grid-cols-2 md:grid-cols-4 gap-y-8">
-          {stats.map((s) => (
-            <div key={s.label} className="text-center">
-              <dt className="sr-only">{s.label}</dt>
-              <dd className="text-logo-yellow text-[30px] leading-9 md:text-[40px] md:leading-[48px] font-extrabold tracking-[-0.02em]">{s.value}</dd>
-              <dd className="mt-1 text-white/85 text-[14px] md:text-[16px]">{s.label}</dd>
-            </div>
+        <nav aria-label="샌달조식 핵심 서비스" className="max-w-7xl mx-auto px-4 md:px-10 py-6 md:py-8 grid grid-cols-2 md:grid-cols-5 md:divide-x divide-white/20">
+          {keywords.map((k, i) => (
+            <Link
+              key={k.title}
+              href={k.href}
+              className={`group text-center px-3 py-4 hover:bg-white/10 transition-colors break-keep ${i === keywords.length - 1 ? "col-span-2 md:col-span-1" : ""}`}
+            >
+              <span className="block text-logo-yellow text-[20px] md:text-[24px] font-extrabold tracking-[-0.02em]">
+                {k.title} <span aria-hidden className="inline-block transition-transform group-hover:translate-x-1">›</span>
+              </span>
+              <span className="mt-1 block text-white/85 text-[13px] md:text-[15px]">{k.desc}</span>
+            </Link>
           ))}
-        </dl>
+        </nav>
       </section>
 
       {/* 담당자 고민 */}

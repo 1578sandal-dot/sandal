@@ -121,8 +121,8 @@ export default function BreakfastPage() {
           description="주요 원재료 확인·구매 관리부터 메뉴 제조·포장, 배송·사내진열까지 기업 조식의 전 과정을 직접 운영합니다."
         />
         <div className="grid sm:grid-cols-2 gap-6">
-          {direct.map((d) => (
-            <article key={d.label} className={`overflow-hidden rounded-[var(--radius-xl)] border ${d.highlight ? "bg-forest border-forest text-white" : "bg-surface border-line"}`}>
+          {direct.map((d, i) => (
+            <article key={d.label} id={`direct-${i + 1}`} className={`overflow-hidden rounded-[var(--radius-xl)] border ${d.highlight ? "bg-forest border-forest text-white" : "bg-surface border-line"}`}>
               <Image src={img(d.src)} alt={d.title} width={760} height={760} className="w-full aspect-[4/3] object-cover" />
               <div className="p-7 md:p-8 break-keep">
                 <p className={`text-[14px] font-bold tracking-[0.1em] ${d.highlight ? "text-logo-yellow" : "text-gold-text"}`}>{d.label}</p>
