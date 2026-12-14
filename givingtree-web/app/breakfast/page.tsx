@@ -115,7 +115,7 @@ export default function BreakfastPage() {
       </section>
 
       {/* 03 DIRECT 4단계 */}
-      <Section tone="cream">
+      <Section tone="cream" id="direct">
         <SectionHeading
           title={<>기업의 아침을 남에게 맡기지 않고,<br /><em>주요 과정을 직접 관리</em>합니다.</>}
           description="주요 원재료 확인·구매 관리부터 메뉴 제조·포장, 배송·사내진열까지 기업 조식의 전 과정을 직접 운영합니다."
@@ -168,7 +168,7 @@ export default function BreakfastPage() {
       </Section>
 
       {/* 05 고객사·근거 */}
-      <Section tone="muted">
+      <Section tone="muted" id="cases">
         <SectionHeading
           eyebrow="REAL CORPORATE PROOF"
           title={<>다양한 기업과 기관의 아침을<br /><em>실제로 운영</em>해 왔습니다.</>}
@@ -206,7 +206,7 @@ export default function BreakfastPage() {
       </Section>
 
       {/* 07 후기 */}
-      <Section tone="cream">
+      <Section tone="cream" id="reviews">
         <SectionHeading
           eyebrow="REAL CLIENT EXPERIENCE"
           title={<>실제 기업 담당자들의<br /><em>생생한 이용 후기</em></>}
@@ -230,7 +230,7 @@ export default function BreakfastPage() {
       </Section>
 
       {/* 08 신뢰 자료 */}
-      <Section>
+      <Section id="trust">
         <SectionHeading
           eyebrow="OFFICIAL TRUST PROOF"
           title={<>운영 경험뿐 아니라,<br /><em>확인 가능한 자료</em>로 신뢰를 더합니다.</>}
@@ -299,7 +299,7 @@ export default function BreakfastPage() {
       </Section>
 
       {/* 12 4주 식단 */}
-      <Section>
+      <Section id="plan">
         <SectionHeading
           eyebrow="4-WEEK MENU PLAN"
           title={<>다양하게 만든 메뉴를,<br /><em>한 달 동안 지루하지 않게.</em></>}
@@ -324,7 +324,7 @@ export default function BreakfastPage() {
       </Section>
 
       {/* 13 예산별 운영안 */}
-      <Section tone="cream">
+      <Section tone="cream" id="budget">
         <SectionHeading
           eyebrow="BUDGET FIT"
           title={<>예산을 메뉴에 맞추는 것이 아니라,<br /><em>기업의 예산에 맞춰</em> 조식을 협의합니다.</>}
@@ -357,7 +357,7 @@ export default function BreakfastPage() {
       </Section>
 
       {/* 16 비교표 */}
-      <Section>
+      <Section id="compare">
         <SectionHeading
           eyebrow="WHY SANDAL BREAKFAST"
           title={<>기업 조식,<br /><em>가격만 비교</em>하고 계신가요?</>}
@@ -399,7 +399,7 @@ export default function BreakfastPage() {
       </Section>
 
       {/* 18 운영조건 */}
-      <Section>
+      <Section id="conditions">
         <SectionHeading
           align="left"
           eyebrow="BEFORE YOU START"

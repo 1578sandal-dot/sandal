@@ -75,6 +75,7 @@ export default function ServicesPage() {
           {services.map(({ num, title, subtitle, desc, detail, tags, href, main }) => (
             <article
               key={num}
+              id={`service-${num}`}
               className={`rounded-[var(--radius-xl)] border p-7 md:p-10 break-keep ${main ? "bg-cream border-line-strong" : "bg-surface-subtle border-line"}`}
             >
                   <div className="flex items-center gap-3 flex-wrap">

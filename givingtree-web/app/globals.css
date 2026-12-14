@@ -50,3 +50,8 @@ body {
 .break-keep {
   word-break: keep-all;
 }
+
+/* 맨 위 메뉴가 고정돼 있으므로, 바로가기로 이동한 구역 제목이 메뉴에 가리지 않게 */
+[id] {
+  scroll-margin-top: 8rem;
+}

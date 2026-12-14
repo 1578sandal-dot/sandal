@@ -24,7 +24,7 @@ export default function ContactPage() {
         description="인원·지역·예산·운영조건을 알려주시면 우리 회사에 맞는 운영 가능 여부부터 안내드립니다."
       />
 
-      <Section>
+      <Section id="inquiry">
         <div className="grid lg:grid-cols-5 gap-10">
           <div className="lg:col-span-3 min-w-0">
             <ContactForm />

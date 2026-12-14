@@ -33,7 +33,7 @@ export default function AboutPage() {
         description="착즙주스, 카페, 브런치 배달 — 10년간 현장에서 버티며 만든 회사입니다. 외부에서도, 정부도 우리의 실행력을 인정해 주었습니다."
       />
 
-      <Section>
+      <Section id="vision">
         <Image
           src="/images/직원오리엔테이션_더기빙트리.jpg"
           alt="샌달조식 직원 오리엔테이션"
@@ -57,7 +57,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section tone="muted">
+      <Section tone="muted" id="journey">
         <SectionHeading align="left" eyebrow="OUR JOURNEY" title={<>우리가 <em>걸어온 길.</em></>} />
         <div className="grid lg:grid-cols-[1.2fr_1fr] gap-10 items-start">
           <ol className="bg-surface border border-line rounded-[var(--radius-xl)] px-6 md:px-8 divide-y divide-line">
@@ -84,7 +84,7 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section tone="cream">
+      <Section tone="cream" id="values">
         <SectionHeading eyebrow="BRAND VALUES" title={<>샌달조식이<br /><em>추구하는 가치.</em></>} />
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {values.map(({ en, ko, desc }) => (

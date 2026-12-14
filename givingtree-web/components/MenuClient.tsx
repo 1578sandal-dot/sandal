@@ -206,6 +206,7 @@ const categories: Category[] = [
 ];
 
 export const MENU_CATEGORY_COUNT = categories.length;
+export const MENU_NAV = categories.map(({ id, name }) => ({ id, name }));
 
 export default function MenuClient() {
   return (
@@ -225,7 +226,7 @@ export default function MenuClient() {
       </nav>
 
       {categories.map(({ id, name, desc, items, tag, cols3 }) => (
-        <section key={id} id={`menu-${id}`} className="scroll-mt-6 pt-14 md:pt-16">
+        <section key={id} id={`menu-${id}`} className="pt-14 md:pt-16">
           <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2 border-b border-line pb-4 break-keep">
             <div>
               <p className="text-gold-text text-[13px] font-bold tracking-[0.14em]">{tag}</p>
