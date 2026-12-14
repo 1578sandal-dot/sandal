@@ -53,7 +53,10 @@ export default function Footer() {
           </p>
           <div className="flex items-center justify-between flex-wrap gap-3">
             <span>Copyright © 2026 The Giving Tree Co., Ltd. All rights reserved.</span>
-            <Link href="/privacy" className="hover:text-white transition-colors">개인정보처리방침</Link>
+            <span className="flex gap-4">
+              <Link href="/site-map" className="hover:text-white transition-colors">사이트맵</Link>
+              <Link href="/privacy" className="hover:text-white transition-colors">개인정보처리방침</Link>
+            </span>
           </div>
         </div>
       </div>

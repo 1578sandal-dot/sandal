@@ -19,6 +19,7 @@ export const SITE_PAGES = [
   { path: "/about", priority: 0.6 },
   { path: "/contact", priority: 0.6 },
   { path: "/privacy", priority: 0.3 },
+  { path: "/site-map", priority: 0.3 },
 ];
 
 export const CONTACT = {
